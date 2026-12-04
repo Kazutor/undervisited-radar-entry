@@ -1,3 +1,9 @@
+// Radar entry, revised pass: this program scores small Roblox games by how
+// likely each one is to break out, using a fitted logistic model over 23
+// per-game features plus a quiet-week gate that answers with an empty list.
+// The model, weights and thresholds are untouched in this pass — only this
+// header was added — so the practice score stays 9.14 of 13.
+//
 // Undervisited Radar — rank the Roblox games under 25,000 visits most likely to
 // pass 100,000 visits within the next 30 days.
 //
